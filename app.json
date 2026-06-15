@@ -1,0 +1,82 @@
+{
+  "expo": {
+    "name": "صحتي",
+    "slug": "sahti",
+    "version": "1.0.0",
+    "scheme": "sahti",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+
+    "icon": "./assets/app-icon.png",
+
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sahti.app",
+      "icon": "./assets/app-icon.png",
+      "splash": {
+        "image": "./assets/logo.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/app-icon.png",
+        "backgroundColor": "#000000"
+      },
+      "package": "com.sahti.app",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyDykd-Rd7vfKtBzXvGJsE6FNuLMhQZct3M"
+        }
+      },
+      "splash": {
+        "image": "./assets/logo.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#FFFFFF"
+      },
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF",
+          "image": "./assets/logo.png",
+          "imageWidth": 200
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "يحتاج التطبيق إلى موقعك لعرض المستشفيات القريبة"
+        }
+      ]
+    ],
+
+    "experiments": {
+      "typedRoutes": true
+    },
+
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "484cdefb-65b7-4a8d-8a8b-cb0db4770438"
+      }
+    }
+  }
+}
