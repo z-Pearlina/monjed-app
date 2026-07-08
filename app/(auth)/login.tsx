@@ -23,7 +23,7 @@ const REMEMBER_KEY = '@sahti_remember_email';
 export default function LoginScreen() {
   const { signIn } = useAuth();
   const { t, isRTL, lang } = useI18n();
-  const brandName = lang === 'ar' ? 'صحتي' : 'Sahti';
+  const brandName = lang === 'ar' ? 'منجد' : 'Monjed';
 
   const [email,    setEmail]    = useState('');
   const [password, setPassword] = useState('');

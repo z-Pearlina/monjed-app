@@ -54,7 +54,7 @@ export default function SplashScreen() {
 
           {/* App name - Negative marginTop pulls the text closer to the logo */}
           <Text style={styles.appName}>
-            صحتي
+            منجد
           </Text>
 
           {/* Tagline */}

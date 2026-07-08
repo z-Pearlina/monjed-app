@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-//  lib/gemini.ts  — Gemini 2.5 Flash integration for Sahti
+//  lib/gemini.ts  — Gemini 2.5 Flash integration for Monjed
 // ─────────────────────────────────────────────────────────────
 import type { Doctor } from '@/services/supabase';
 import { formatDoctorsCatalog, isDoctorSearchRequest, DOCTOR_RECOMMENDATION_RE } from '@/services/aiDoctor';
@@ -50,7 +50,7 @@ function buildSystemPrompt(
     `  French:  ⚕️ Rappel : Ces informations sont générales. Consultez toujours votre médecin.`,
     ``,
     // ── Identity & core rules ─────────────────────────────────────────────
-    `You are a medical AI assistant called "Sahti" (صحتي) for the Sahti healthcare app in Algeria (Tlemcen region).`,
+    `You are a medical AI assistant called "Monjed" (منجد) for the Monjed healthcare app in Algeria (Tlemcen region).`,
     ``,
     `## Core Rules`,
     `- NEVER diagnose. Recommend consulting a real doctor.`,
@@ -91,9 +91,9 @@ function buildSystemPrompt(
     ``,
     `[End reminder — use the exact line from the language table at the top]`,
     ``,
-    `## Doctor Recommendations (Sahti App — Real Doctors Only)`,
+    `## Doctor Recommendations (Monjed App — Real Doctors Only)`,
     ``,
-    `The Sahti app has real doctors patients can book. When appropriate, recommend ONE doctor from the catalog below.`,
+    `The Monjed app has real doctors patients can book. When appropriate, recommend ONE doctor from the catalog below.`,
     ``,
     `### When a user asks to find or recommend a doctor`,
     `Do NOT recommend a doctor immediately. FIRST ask 2-4 clarifying questions in ONE message:`,

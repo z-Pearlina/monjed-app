@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "صحتي",
-    "slug": "sahti",
+    "name": "منجد",
+    "slug": "monjed",
     "version": "1.0.0",
-    "scheme": "sahti",
+    "scheme": "monjed",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,

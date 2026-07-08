@@ -292,7 +292,7 @@ export default function SettingsScreen() {
 
         {/* Footer */}
         <View style={{ alignItems: 'center', paddingVertical: 8, gap: 4 }}>
-          <Text style={{ fontFamily: Fonts.bold, fontSize: 14, color: Colors.primary }}>صحتي</Text>
+          <Text style={{ fontFamily: Fonts.bold, fontSize: 14, color: Colors.primary }}>منجد</Text>
           <Text style={{ fontFamily: Fonts.regular, fontSize: 12, color: MUTED }}>v1.0.0  •  Oran, Algeria</Text>
           <Text style={{ fontFamily: Fonts.regular, fontSize: 11, color: MUTED, marginTop: 2 }}>{t('settings.made_with')}</Text>
         </View>

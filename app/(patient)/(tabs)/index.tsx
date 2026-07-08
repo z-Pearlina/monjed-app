@@ -21,7 +21,7 @@ import { getAvatarColor, getInitials } from '@/utils/doctorUtils';
 import { useEffect, useState } from 'react';
 import { supabase, getDoctors, getMyPatientId, getNextAppointment, localized, type Doctor } from '@/services/supabase';
 
-const soon = () => Alert.alert('صحتي', 'قريباً');
+const soon = () => Alert.alert('منجد', 'قريباً');
 
 /* ── Section Title ─────────────────────────────────────────────── */
 function SectionTitle({ label, onSeeAll }: { label: string; onSeeAll?: () => void }) {

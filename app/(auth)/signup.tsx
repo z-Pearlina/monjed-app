@@ -20,7 +20,7 @@ import { rs, hp, wp }   from '@/utils/responsive';
 export default function SignupScreen() {
   const { signUp }   = useAuth();
   const { t, isRTL, lang } = useI18n();
-  const brandName = lang === 'ar' ? 'صحتي' : 'Sahti';
+  const brandName = lang === 'ar' ? 'منجد' : 'Monjed';
 
   const [fullName,    setFullName]    = useState('');
   const [username,    setUsername]    = useState('');

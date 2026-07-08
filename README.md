@@ -1,4 +1,4 @@
-# صحتي — Sahti
+# منجد — Monjed
 
 > A trilingual AI-powered patient health companion for Algeria — book doctors, track medications, and call for help, all in Arabic, English, or French.
 

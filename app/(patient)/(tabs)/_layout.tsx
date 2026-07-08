@@ -80,7 +80,7 @@ export default function TabsLayout() {
   const { profile, user, signOut } = useAuth();
   const displayName    = profile ? `${profile.first_name ?? ''} ${profile.last_name ?? ''}`.trim() || 'المريض' : 'المريض';
   const displayInitial = profile?.first_name?.[0] ?? profile?.last_name?.[0] ?? '؟';
-  const displaySub     = user?.email ?? 'مريض • تطبيق صحتي';
+  const displaySub     = user?.email ?? 'مريض • تطبيق منجد';
 
   /* Sidebar slide */
   const sidebarX        = useRef(new Animated.Value(SIDEBAR_W)).current;

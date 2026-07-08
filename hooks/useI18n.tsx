@@ -1,4 +1,4 @@
-// lib/i18n.tsx  ── Translation system for صحتي (ar / en / fr)
+// lib/i18n.tsx  ── Translation system for منجد (ar / en / fr)
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { I18nManager } from 'react-native';
@@ -41,7 +41,7 @@ export const translations: Record<string, Record<Lang, string>> = {
   'auth.login_title':    { ar:'مرحباً بك',        en:'Welcome back',        fr:'Bon retour'           },
   'auth.login_sub':      { ar:'سجّل الدخول للمتابعة', en:'Sign in to continue', fr:'Connectez-vous'    },
   'auth.signup_title':   { ar:'إنشاء حساب',        en:'Create account',      fr:'Créer un compte'      },
-  'auth.signup_sub':     { ar:'انضم إلى صحتي',      en:'Join Sahti today',    fr:'Rejoignez Sahti'      },
+  'auth.signup_sub':     { ar:'انضم إلى منجد',      en:'Join Monjed today',   fr:'Rejoignez Monjed'     },
   'auth.email':          { ar:'البريد الإلكتروني',   en:'Email address',       fr:'Adresse e-mail'       },
   'auth.password':       { ar:'كلمة المرور',         en:'Password',            fr:'Mot de passe'         },
   'auth.full_name':      { ar:'الاسم الكامل',        en:'Full name',           fr:'Nom complet'          },
@@ -144,7 +144,7 @@ export const translations: Record<string, Record<Lang, string>> = {
   'nav.privacy':       { ar:'الخصوصية',          en:'Privacy',          fr:'Confidentialité'   },
   'nav.settings':      { ar:'الإعدادات',         en:'Settings',         fr:'Paramètres'        },
   'nav.logout':        { ar:'تسجيل الخروج',      en:'Sign out',         fr:'Déconnexion'       },
-  'nav.version':       { ar:'صحتي — الإصدار 1.0.0', en:'Sahti — v1.0.0', fr:'Sahti — v1.0.0'  },
+  'nav.version':       { ar:'منجد — الإصدار 1.0.0', en:'Monjed — v1.0.0', fr:'Monjed — v1.0.0'  },
 
   /* ── AI Assistant ───────────────────────────────────────── */
   'ai.greeting':        { ar:'مرحباً',              en:'Hello',              fr:'Bonjour'              },
