@@ -1,167 +1,241 @@
-# منجد — Monjed
+<div align="center">
 
-> A trilingual AI-powered patient health companion for Algeria — book doctors, track medications, and call for help, all in Arabic, English, or French.
+<img src="assets/banner.png" alt="Monjed — AI-powered health companion" width="100%" />
 
-<p align="left">
-  <img src="https://img.shields.io/badge/React_Native-0.81-61DAFB?style=flat-square&logo=react&logoColor=white" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-SDK_54-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
-  <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Supabase-PostgreSQL-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Google_Gemini-2.5_Flash-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemini AI" />
-  <img src="https://img.shields.io/badge/Platform-Android_|_iOS-lightgrey?style=flat-square" alt="Platform" />
+<br/>
+
+<!-- Badges -->
+<p>
+  <img src="https://img.shields.io/badge/Expo-SDK_54-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/React_Native-0.81-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React Native" />
+  <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Supabase-PostgreSQL-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Gemini-2.5_Flash-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini" />
 </p>
 
----
+<p>
+  <img src="https://img.shields.io/badge/Platform-Android_·_iOS-42dfd8?style=flat-square" alt="Platform" />
+  <img src="https://img.shields.io/badge/Languages-AR_·_EN_·_FR-29B6A5?style=flat-square" alt="Languages" />
+  <img src="https://img.shields.io/badge/RTL-Ready-38C7B5?style=flat-square" alt="RTL" />
+  <img src="https://img.shields.io/badge/License-MIT-2BB5A3?style=flat-square" alt="License" />
+</p>
 
-## Features
+<p><b>A trilingual, AI-powered patient health companion for Algeria.</b><br/>
+Book doctors, track medications, and call for help — in Arabic, English, or French.</p>
 
-- **AI Doctor Assistant** — conversational triage powered by Gemini 2.5 Flash; recommends doctors from the live catalog and links directly to their booking page
-- **Doctor Discovery** — searchable, filterable list and interactive map of clinics across Algeria; filter by specialty, availability, and location
-- **Appointment Booking** — pick a date and time slot, see only slots that are actually open (vacation windows and existing bookings are blocked in real time)
-- **Medication Tracker** — schedule doses with intervals (daily, twice, thrice, every N hours), track taken/missed history, and get dose reminders
-- **Emergency SOS** — draggable floating button; tap to open emergency contacts, long-press to send an SMS with live GPS location to all emergency contacts and dial 1548
-- **Trilingual & RTL** — full Arabic (default), English, and French support with automatic RTL layout switching
-- **Profile & Health Record** — blood type, chronic conditions, allergies, past surgeries, insurance ID, and more
-- **Real-time Updates** — appointment status changes (confirmed / cancelled / rejected) push instantly via Supabase Realtime
+<p>
+  <a href="#-features">Features</a> ·
+  <a href="#-screenshots">Screenshots</a> ·
+  <a href="#-tech-stack">Tech Stack</a> ·
+  <a href="#-architecture">Architecture</a> ·
+  <a href="#-getting-started">Getting Started</a>
+</p>
 
----
-
-## Screenshots
-
-| Home | AI Assistant | Map | Booking |
-|------|-------------|-----|---------|
-| _coming soon_ | _coming soon_ | _coming soon_ | _coming soon_ |
-
-| Medications | Appointments | Doctor Profile | Emergency |
-|-------------|-------------|----------------|-----------|
-| _coming soon_ | _coming soon_ | _coming soon_ | _coming soon_ |
+</div>
 
 ---
 
-## Tech Stack
+## ✨ Overview
+
+**Monjed (منجد — "the one who brings aid")** puts a calm, capable health assistant in every patient's pocket. Describe how you feel in your own language and Gemini triages your symptoms, then hands you off to a **real, bookable doctor** from a live catalog — with an interactive map, appointment slots that respect the doctor's real availability, a medication scheduler, and a one‑tap **emergency SOS** that shares your live GPS location. Fully right‑to‑left, fully trilingual, built natively for Algeria.
+
+---
+
+## 🚀 Features
+
+|  |  |
+|---|---|
+| 🤖 **AI Doctor Assistant** | Conversational symptom triage powered by Gemini 2.5 Flash. Asks clarifying questions, gives structured guidance, and recommends a real doctor from the live catalog — never diagnoses, always safe. |
+| 🗺️ **Doctor Discovery** | Searchable, filterable list **and** interactive map of clinics across Algeria. Filter by specialty, availability, and location. |
+| 📅 **Smart Booking** | Pick a date and time — you only ever see slots that are actually open. Vacation windows and existing bookings are blocked in real time. |
+| 💊 **Medication Tracker** | Schedule doses (daily, twice, thrice, every _N_ hours), track taken/missed history, and get dose reminders. |
+| 🆘 **Emergency SOS** | Draggable floating button — tap for emergency contacts, long‑press to SMS your **live GPS location** to all contacts and dial 1548. |
+| 🌍 **Trilingual & RTL** | Full Arabic (default), English, and French with automatic right‑to‑left layout switching. |
+| 🩺 **Health Record** | Blood type, chronic conditions, allergies, past surgeries, insurance ID, and more — all in one profile. |
+| ⚡ **Realtime** | Appointment status changes (confirmed / cancelled / rejected) push instantly via Supabase Realtime. |
+
+---
+
+## 📱 Screenshots
+
+> 🖼️ **These are placeholders.** Drop your real screenshots into `docs/screenshots/` with the filenames below and they'll appear automatically. (See [how to add screenshots](#-adding-your-own-screenshots).)
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center"><img src="https://placehold.co/240x500/E8F7F4/29B6A5/png?text=Home" width="180" alt="Home" /><br/><sub><b>Home</b></sub></td>
+    <td align="center"><img src="https://placehold.co/240x500/E8F7F4/29B6A5/png?text=AI+Assistant" width="180" alt="AI Assistant" /><br/><sub><b>AI Assistant</b></sub></td>
+    <td align="center"><img src="https://placehold.co/240x500/E8F7F4/29B6A5/png?text=Map" width="180" alt="Map" /><br/><sub><b>Clinic Map</b></sub></td>
+    <td align="center"><img src="https://placehold.co/240x500/E8F7F4/29B6A5/png?text=Booking" width="180" alt="Booking" /><br/><sub><b>Booking</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://placehold.co/240x500/E8F7F4/29B6A5/png?text=Meds" width="180" alt="Medications" /><br/><sub><b>Medications</b></sub></td>
+    <td align="center"><img src="https://placehold.co/240x500/E8F7F4/29B6A5/png?text=Appointments" width="180" alt="Appointments" /><br/><sub><b>Appointments</b></sub></td>
+    <td align="center"><img src="https://placehold.co/240x500/E8F7F4/29B6A5/png?text=Doctor" width="180" alt="Doctor Profile" /><br/><sub><b>Doctor Profile</b></sub></td>
+    <td align="center"><img src="https://placehold.co/240x500/FEE2E2/DC2626/png?text=SOS" width="180" alt="Emergency" /><br/><sub><b>Emergency SOS</b></sub></td>
+  </tr>
+</table>
+
+</div>
+
+### 🎬 Demo
+
+<div align="center">
+  <img src="https://placehold.co/720x400/0C6B62/EAFFFB/png?text=Add+a+screen+recording+GIF+here" width="70%" alt="Demo GIF placeholder" />
+  <br/><sub>Record a 15–20s walkthrough, export as GIF, and drop it here.</sub>
+</div>
+
+<details>
+<summary><b>📸 Adding your own screenshots</b></summary>
+
+<br/>
+
+**Option A — commit them to the repo**
+1. Create a folder: `docs/screenshots/`
+2. Add your images (e.g. `home.png`, `ai.png`, `map.png`…).
+3. Swap the placeholder URLs above for relative paths, e.g. `docs/screenshots/home.png`.
+
+**Option B — the quick GitHub trick (great for GIFs)**
+1. Open any Issue or PR on GitHub (you don't have to submit it).
+2. **Drag & drop** your image/GIF into the comment box — GitHub uploads it and inserts a `user-images.githubusercontent.com/...` URL.
+3. Copy that URL into this README.
+
+**Recording a GIF:** use your phone's built-in screen recorder (or Android Studio's emulator recorder), then convert to GIF with [ezgif.com](https://ezgif.com/video-to-gif) or `ffmpeg`. Keep it under ~10 MB so it loads fast.
+
+</details>
+
+---
+
+## 🧩 Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
-| Framework | React Native 0.81 + Expo SDK 54 |
-| Routing | Expo Router v6 (file-based) |
-| Language | TypeScript 5.9 (strict) |
-| Backend & Auth | Supabase (PostgreSQL + Row-Level Security) |
-| AI | Google Gemini 2.5 Flash |
-| Maps | react-native-maps |
-| Styling | NativeWind (Tailwind CSS) + StyleSheet |
-| Icons | Lucide React Native |
-| Fonts | Cairo & Tajawal (Google Fonts — Arabic-optimised) |
-| Animations | React Native Reanimated 4 + Animated API |
-| Location | expo-location |
-| Haptics | expo-haptics |
+| **Framework** | React Native 0.81 · Expo SDK 54 |
+| **Routing** | Expo Router v6 (file‑based, typed routes) |
+| **Language** | TypeScript 5.9 (strict) |
+| **Backend & Auth** | Supabase — PostgreSQL + Row‑Level Security + Realtime |
+| **AI** | Google Gemini 2.5 Flash |
+| **Maps** | react-native-maps |
+| **Styling** | NativeWind (Tailwind CSS) + StyleSheet |
+| **Icons** | Lucide React Native |
+| **Fonts** | Cairo & Tajawal (Arabic‑optimised) |
+| **Animation** | Reanimated 4 + Animated API |
+| **Device** | expo-location · expo-haptics · expo-speech |
 
 ---
 
-## Getting Started
+## 🏗️ Architecture
 
-### Prerequisites
-
-- Node.js 18+
-- [Expo CLI](https://docs.expo.dev/get-started/installation/) (`npm install -g expo-cli`)
-- Android Studio (for Android emulator) or Xcode (for iOS simulator)
-- A Supabase project with the schema applied (see `services/supabase.ts` for the expected table structure)
-- A Google Gemini API key
-
-### Installation
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/your-username/sahti.git
-cd sahti
-
-# 2. Install dependencies
-npm install
-
-# 3. Configure environment
-#    Open services/supabase.ts and replace SUPABASE_URL + SUPABASE_ANON_KEY
-#    Open services/gemini.ts and replace the GEMINI_API_KEY value
-
-# 4. Start the development server
-npm start
+```mermaid
+flowchart LR
+    U([👤 Patient]) --> APP[📱 Monjed App<br/>React Native + Expo Router]
+    APP -->|Auth · Data · Realtime| SB[(🗄️ Supabase<br/>PostgreSQL + RLS)]
+    APP -->|Symptom triage| AI[🤖 Gemini 2.5 Flash]
+    APP -->|Clinics & routes| MAP[🗺️ react-native-maps]
+    AI -->|Recommends one| DOC[[🩺 Real bookable doctor]]
+    DOC -->|Deep-links to booking| APP
+    SB -->|Push status changes| APP
 ```
 
-Then press **a** to open on Android, **i** for iOS, or scan the QR code with the Expo Go app.
-
-### Building an APK
-
-```bash
-# Development build (local)
-expo run:android
-
-# Production APK via EAS Build
-eas build --platform android --profile preview
-```
-
----
-
-## Folder Structure
+<details>
+<summary><b>📂 Folder structure</b></summary>
 
 ```
 sahti/
 ├── app/                        # Expo Router screens (file-based routes)
 │   ├── _layout.tsx             # Root layout — fonts, auth gate, SOS overlay
-│   ├── index.tsx               # Splash / landing screen
-│   ├── (auth)/
-│   │   ├── login.tsx
-│   │   └── signup.tsx
+│   ├── index.tsx               # Splash / landing
+│   ├── (auth)/                 # login · signup
 │   └── (patient)/
-│       ├── (tabs)/
-│       │   ├── _layout.tsx     # Custom tab bar
-│       │   └── index.tsx       # Home dashboard
+│       ├── (tabs)/             # Custom tab bar + home dashboard
 │       ├── ai.tsx              # AI doctor chat
 │       ├── appointments.tsx
 │       ├── booking/[id].tsx    # Date & slot picker
 │       ├── doctor/[id].tsx     # Doctor profile & reviews
-│       ├── doctors.tsx         # Doctor search & filter
-│       ├── emergency.tsx       # Emergency contacts manager
+│       ├── doctors.tsx         # Search & filter
 │       ├── map.tsx             # Interactive clinic map
-│       ├── medications.tsx     # Medication scheduler & history
-│       ├── notifications.tsx
-│       ├── profile.tsx
-│       └── settings.tsx
+│       ├── medications.tsx     # Scheduler & history
+│       ├── emergency.tsx       # Emergency contacts
+│       ├── profile.tsx  ·  settings.tsx  ·  notifications.tsx
 │
-├── assets/fonts/               # Cairo & Tajawal font files
-│
-├── components/ui/              # Reusable UI components
-│   ├── CustomTabBar.tsx        # Notched SVG tab bar with centre search button
-│   ├── FloatingSOS.tsx         # Draggable SOS button with countdown
-│   └── WaveBottom.tsx          # Decorative SVG wave
-│
-├── constants/
-│   ├── appointmentStatus.ts    # Shared status colours, icons, dot colours
-│   ├── colors.ts               # Single source of truth for the colour palette
-│   └── fonts.ts                # Font family names
-│
-├── data/
-│   └── localDoctors.ts         # Locally-seeded doctor records (offline fallback)
-│
-├── hooks/
-│   ├── useAuth.tsx             # Supabase session management
-│   └── useI18n.tsx             # Translations + RTL direction + language switcher
-│
-├── services/
-│   ├── aiDoctor.ts             # Doctor scoring & recommendation logic
-│   ├── gemini.ts               # Gemini API client & chat history management
-│   ├── notifications.ts        # Dose reminder scheduling (stub for Expo Go)
-│   └── supabase.ts             # Supabase client, types, and query helpers
-│
-└── utils/
-    ├── doctorUtils.ts          # getAvatarColor, getInitials (shared across screens)
-    ├── responsive.ts           # rs() — scale helper for different screen sizes
-    └── scheduleUtils.ts        # Slot generation & vacation-window blocking
+├── components/ui/              # CustomTabBar · FloatingSOS · WaveBottom
+├── constants/                  # colors · fonts · appointmentStatus
+├── data/                       # localDoctors (offline fallback)
+├── hooks/                      # useAuth · useI18n (translations + RTL)
+├── services/                   # supabase · gemini · aiDoctor · notifications
+└── utils/                      # doctorUtils · responsive · scheduleUtils
+```
+
+</details>
+
+---
+
+## ⚡ Getting Started
+
+### Prerequisites
+- **Node.js 18+**
+- **Expo CLI** — `npm install -g expo-cli`
+- Android Studio (emulator) or Xcode (simulator), or the **Expo Go** app on your phone
+- A **Supabase** project (schema in `services/supabase.ts`) and a **Google Gemini** API key
+
+### Installation
+
+```bash
+# 1. Clone
+git clone https://github.com/z-Pearlina/sahti-app.git
+cd sahti-app
+
+# 2. Install
+npm install
+
+# 3. Configure
+#    services/supabase.ts  → SUPABASE_URL + SUPABASE_ANON_KEY
+#    services/gemini.ts    → GEMINI_API_KEY
+
+# 4. Run
+npx expo start --clear
+```
+
+Press **a** for Android, **i** for iOS, or scan the QR code with **Expo Go**.
+
+### Build an APK
+
+```bash
+eas build --platform android --profile preview
 ```
 
 ---
 
-## License
+## 🌍 Trilingual by Design
 
-MIT © 2025 Pearl
+Monjed ships in **Arabic (default), English, and French** — not as an afterthought, but built in from day one. Switching language flips the entire UI to **right‑to‑left** automatically, the AI responds in the user's language, and every doctor, specialty, and status label is localized. One tap in Settings, and the whole app changes.
+
+<div align="center">
+  <code>العربية</code> &nbsp;·&nbsp; <code>English</code> &nbsp;·&nbsp; <code>Français</code>
+</div>
 
 ---
 
-<p align="center">Built with ❤️ for better healthcare access in Algeria</p>
+## 🗺️ Roadmap
+
+- [x] AI symptom triage with real doctor hand-off
+- [x] Interactive clinic map + smart booking
+- [x] Trilingual RTL support
+- [x] Emergency SOS with live location
+- [ ] Push notifications (dev-client build)
+- [ ] Doctor-side dashboard
+- [ ] Pharmacy & prescription integration
+
+---
+
+## 📄 License
+
+Released under the **MIT License** — © 2026 Pearl.
+
+---
+
+<div align="center">
+  <sub>Built with 💚 for better healthcare access in Algeria.</sub><br/>
+  <sub><b>منجد</b> — رعايتك • صحتك • أولويتنا</sub>
+</div>
