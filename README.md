@@ -183,8 +183,8 @@ sahti/
 
 ```bash
 # 1. Clone
-git clone https://github.com/z-Pearlina/sahti-app.git
-cd sahti-app
+git clone https://github.com/z-Pearlina/monjed-app.git
+cd monjed-app
 
 # 2. Install
 npm install
