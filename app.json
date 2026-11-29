@@ -7,15 +7,12 @@
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
-
     "icon": "./assets/app-icon.png",
-
     "splash": {
       "image": "./assets/logo.png",
       "resizeMode": "contain",
       "backgroundColor": "#FFFFFF"
     },
-
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "com.sahti.app",
@@ -26,18 +23,12 @@
         "backgroundColor": "#FFFFFF"
       }
     },
-
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/app-icon.png",
         "backgroundColor": "#000000"
       },
       "package": "com.sahti.app",
-      "config": {
-        "googleMaps": {
-          "apiKey": "AIzaSyDykd-Rd7vfKtBzXvGJsE6FNuLMhQZct3M"
-        }
-      },
       "splash": {
         "image": "./assets/logo.png",
         "resizeMode": "contain",
@@ -48,7 +39,6 @@
         "android.permission.ACCESS_FINE_LOCATION"
       ]
     },
-
     "plugins": [
       "expo-router",
       "expo-font",
@@ -67,11 +57,9 @@
         }
       ]
     ],
-
     "experiments": {
       "typedRoutes": true
     },
-
     "extra": {
       "router": {},
       "eas": {

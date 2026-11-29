@@ -4,7 +4,9 @@
 import type { Doctor } from '@/services/supabase';
 import { formatDoctorsCatalog, isDoctorSearchRequest, DOCTOR_RECOMMENDATION_RE } from '@/services/aiDoctor';
 
-const GEMINI_API_KEY: string = 'AIzaSyBEGEa8yvefXLz7jAXw7EWE3T6RWS-RA90';
+// Read from .env (see .env.example). Never commit real keys.
+// Without a key the assistant falls back to built-in demo replies.
+const GEMINI_API_KEY: string = process.env.EXPO_PUBLIC_GEMINI_API_KEY ?? '';
 
 const API_URL =
   'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';

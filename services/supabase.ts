@@ -3,8 +3,13 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createClient } from '@supabase/supabase-js';
 import { LOCAL_DOCTORS, getLocalDoctor } from '@/data/localDoctors';
 
-const SUPABASE_URL      = 'https://xbjatlgpgnrsorcdcbet.supabase.co';
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhiamF0bGdwZ25yc29yY2RjYmV0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzk4OTI4MzYsImV4cCI6MjA5NTQ2ODgzNn0.q4l32MsgYs5lvcJ7IoG70ZdzILOMF7DYZ7EYGYbev2c';
+// Read from .env (see .env.example). Never commit real keys.
+const SUPABASE_URL      = process.env.EXPO_PUBLIC_SUPABASE_URL ?? '';
+const SUPABASE_ANON_KEY = process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY ?? '';
+
+if (!SUPABASE_URL || !SUPABASE_ANON_KEY) {
+  console.warn('[Monjed] Missing EXPO_PUBLIC_SUPABASE_URL / EXPO_PUBLIC_SUPABASE_ANON_KEY — copy .env.example to .env');
+}
 
 export const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
   auth: {
