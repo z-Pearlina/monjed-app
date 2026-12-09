@@ -1,0 +1,74 @@
+name: Build APK
+
+# Runs only on the apk-build branch. The Gemini and Google Maps keys are kept
+# encrypted in .github/build/build-keys.enc and are only decrypted on the runner.
+on:
+  push:
+    branches: [apk-build]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      EXPO_PUBLIC_SUPABASE_URL: https://xbjatlgpgnrsorcdcbet.supabase.co
+      EXPO_NO_TELEMETRY: '1'
+      CI: '1'
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decrypt build keys
+        env:
+          RAW_PASS: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          PASS=$(printf '%s' "$RAW_PASS" | tr -d '[:space:]')
+          echo "::add-mask::$PASS"
+          echo "EXPO_PUBLIC_SUPABASE_ANON_KEY=$PASS" >> "$GITHUB_ENV"
+          PASS="$PASS" openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 \
+            -in .github/build/build-keys.enc -out "$RUNNER_TEMP/keys.env" -pass env:PASS \
+            || { echo "Could not decrypt the build keys"; exit 1; }
+          while IFS='=' read -r k v; do
+            [ -z "$k" ] && continue
+            echo "::add-mask::$v"
+            echo "$k=$v" >> "$GITHUB_ENV"
+          done < "$RUNNER_TEMP/keys.env"
+          rm -f "$RUNNER_TEMP/keys.env"
+          echo "Keys loaded: $(cut -d= -f1 .github/build/build-keys.enc >/dev/null 2>&1; echo ok)"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate the Android project
+        run: npx expo prebuild --platform android --no-install
+
+      - name: Build release APK
+        working-directory: android
+        run: |
+          echo "org.gradle.jvmargs=-Xmx6g -XX:MaxMetaspaceSize=1g" >> gradle.properties
+          ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,armeabi-v7a
+
+      - name: Check the bundle has the keys (names only)
+        run: |
+          APK=android/app/build/outputs/apk/release/app-release.apk
+          ls -la "$APK"
+          unzip -p "$APK" assets/index.android.bundle | strings | grep -c "generativelanguage.googleapis.com" || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: monjed-apk
+          path: android/app/build/outputs/apk/release/app-release.apk
+          retention-days: 3
