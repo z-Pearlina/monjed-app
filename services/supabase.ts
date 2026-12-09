@@ -1,7 +1,7 @@
 import 'react-native-url-polyfill/auto';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createClient } from '@supabase/supabase-js';
-import { LOCAL_DOCTORS, getLocalDoctor } from '@/data/localDoctors';
+import { getLocalDoctor } from '@/data/localDoctors';
 
 // Read from .env (see .env.example). Never commit real keys.
 const SUPABASE_URL      = process.env.EXPO_PUBLIC_SUPABASE_URL ?? '';
@@ -223,8 +223,9 @@ export async function getDoctors(): Promise<Doctor[]> {
     .from('doctors')
     .select('*')
     .order('rating', { ascending: false });
-  if (error) return LOCAL_DOCTORS as Doctor[];
-  return [...(data ?? []), ...(LOCAL_DOCTORS as Doctor[])];
+  // Only doctors stored in Supabase are listed: they are the ones that can really be booked.
+  if (error) return [];
+  return data ?? [];
 }
 
 export async function getDoctorById(id: string): Promise<Doctor | null> {
